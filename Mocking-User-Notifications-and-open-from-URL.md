@@ -2,7 +2,7 @@ Detox supports mocking both local and push notifications for iOS apps.
 
 Using `relauchApp()` with custom params will trigger the mocking mechanism.
 
-```
+```js
 simulator.relaunchApp(done)
 ```
 
@@ -10,6 +10,8 @@ simulator.relaunchApp(done)
 >NOTE: The mocking mechanism will not mimic the UI of a push notification, instead, it will only simulate the code flow of a user tapping a notification.
 
 #### Mocking Push Notification when app is shutdown
+Define you push data according to the [following json](https://github.com/wix/detox/blob/master/detox/ios/DetoxUserNotificationTests/user_notification_push_trigger.json)
+
 ```js
 simulator.relaunchApp({userNotification: userNotificationPushTrigger} ,done);
 ```
