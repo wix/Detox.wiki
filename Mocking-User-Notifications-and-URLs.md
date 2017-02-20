@@ -7,7 +7,7 @@ Detox supports mocking user notifications for iOS apps.
 
 #### Notification JSON Format
 
-See the [User Notifications JSON Format Documentation page](https://github.com/wix/detox/wiki/User-Notifications-JSON-Format-Documentation) for more information.
+See the [user notifications JSON format documentation page](https://github.com/wix/detox/wiki/User-Notifications-JSON-Format-Documentation) for more information.
 
 #### Mocking App Launch with a Notification
 
@@ -70,7 +70,7 @@ simulator.relaunchApp({url: url}, done);
 ```js
 describe('relaunchApp', () => {
     before((done) => {
-      simulator.relaunchApp({url: `scheme://some.url`}, done);
+      simulator.relaunchApp({url: ‘scheme://some.url'}, done);
     });
     it('should tap successfully', () => {
 		expect(element(by.label('a label'))).toBeVisible();
@@ -80,5 +80,5 @@ describe('relaunchApp', () => {
 
 #### Mocking Opening URL on a Launched App
 ```js
-simulator.openURL(`scheme://some.url`);
+simulator.openURL(‘scheme://some.url');
 ```
