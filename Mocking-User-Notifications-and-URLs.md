@@ -70,7 +70,7 @@ simulator.relaunchApp({url: url}, done);
 ```js
 describe('relaunchApp', () => {
     before((done) => {
-      simulator.relaunchApp({url: ‘scheme://some.url'}, done);
+      simulator.relaunchApp({url: 'scheme://some.url'}, done);
     });
     it('should tap successfully', () => {
 		expect(element(by.label('a label'))).toBeVisible();
@@ -80,5 +80,5 @@ describe('relaunchApp', () => {
 
 #### Mocking Opening URL on a Launched App
 ```js
-simulator.openURL(‘scheme://some.url');
+simulator.openURL('scheme://some.url');
 ```
