@@ -6,7 +6,7 @@ The JSON object passed to Detox needs to provide some required data, but can als
 
 | Key | Required | Value Type | Description |
 |---------------------|----------|------------|---------------------------------------------------------------------------------------------------|
-| `trigger` | Yes | Object | The conditions that trigger the delivery of the notification. See the [Triggers section]() below. |
+| `trigger` | Yes | Object | The conditions that trigger the delivery of the notification. See the [Triggers section](https://github.com/wix/detox/wiki/User-Notifications-JSON-Format-Documentation#triggers) below. |
 | `title` | No | String | A short description of the reason for the alert. |
 | `subtitle` | No | String | A secondary description of the reason for the alert. |
 | `body` | No | String | The body of the notification. |
@@ -26,8 +26,8 @@ Triggers are objects representing the trigger.
 | `type` | Yes | String | The conditions that trigger the delivery of the notification.<br /><br /> There are four types of triggers supported by Detox at this time:<br /> • `push`<br /> • `calendar`<br /> • `timeInterval`<br /> • `location`<br /> |
 | `repeats` | No | Boolean | Indicates whether the event repeats. Only used for `calendar`, `timeInterval` and `location` trigger types. |
 | `timeInterval` | Yes for `timeInterval` trigger type | Number | The time interval used to create the trigger. |
-| `date-components` | Yes for `calendar` trigger type | Object | The date components used to construct this object. See the [Date Components section]() below. |
-| `region` | Yes for `location` trigger type | Object | The region used to determine when the notification is sent. See the [Region section]() below. |
+| `date-components` | Yes for `calendar` trigger type | Object | The date components used to construct this object. See the [Date Components section](https://github.com/wix/detox/wiki/User-Notifications-JSON-Format-Documentation#date-components) below. |
+| `region` | Yes for `location` trigger type | Object | The region used to determine when the notification is sent. See the [Region section](https://github.com/wix/detox/wiki/User-Notifications-JSON-Format-Documentation#region) below. |
 
 ### Date Components
 
@@ -50,7 +50,7 @@ Triggers are objects representing the trigger.
 
 | Key | Required | Value Type | Description |
 |-----------------|----------|------------|------------------------------------------------------------------------------------|
-| `center` | Yes | Object | The center point of the geographic area. See the [Coordinate section]() below. |
+| `center` | Yes | Object | The center point of the geographic area. See the [Coordinate section](https://github.com/wix/detox/wiki/User-Notifications-JSON-Format-Documentation#coordinate) below. |
 | `radius` | Yes | Number | The radius (measured in meters) that defines the geographic area’s outer boundary. |
 | `notifyOnEntry` | No | Boolean | Indicates that notifications are generated upon entry into the region. |
 | `notifyOnExit` | No | Boolean | Indicates that notifications are generated upon exit from the region. |
