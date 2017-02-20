@@ -5,13 +5,9 @@ Detox supports mocking user notifications for iOS apps.
 
 >NOTE: The mocking mechanism will not mimic the UI of a user notification. Instead, it will only simulate the flow of a user-selected notifications.
 
-#### Notification Triggers
+#### Notification JSON Format
 
-1. [Calendar Trigger](https://github.com/wix/detox/blob/master/detox/ios/DetoxUserNotificationTests/user_notification_calendar_trigger.json)
-2. [Location Trigger](https://github.com/wix/detox/blob/master/detox/ios/DetoxUserNotificationTests/user_notification_location_trigger.json)
-3. [Time Interval Trigger](https://github.com/wix/detox/blob/master/detox/ios/DetoxUserNotificationTests/user_notification_timeInterval_trigger.json)
-4. [Push Trigger]
-(https://github.com/wix/detox/blob/master/detox/ios/DetoxUserNotificationTests/user_notification_push_trigger.json)
+See the [User Notifications JSON Format Documentation page](https://github.com/wix/detox/wiki/User-Notifications-JSON-Format-Documentation) for more information.
 
 #### Mocking App Launch with a Notification
 
