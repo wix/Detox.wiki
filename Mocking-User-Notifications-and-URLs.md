@@ -18,7 +18,7 @@ Detox supports mocking user notifications for iOS apps.
 Using `relauchApp()` with custom params will trigger the mocking mechanism.
 
 ```js
-simulator.relaunchApp({userNotification: notification} ,done);
+simulator.relaunchApp({userNotification: notification}, done);
 ```
 **Example:**
 
