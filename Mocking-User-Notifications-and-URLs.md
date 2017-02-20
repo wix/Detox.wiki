@@ -1,6 +1,8 @@
-Detox supports mocking user notifications for iOS apps.
 
 ### Notifications
+
+Detox supports mocking user notifications for iOS apps.
+
 >NOTE: The mocking mechanism will not mimic the UI of a user notification. Instead, it will only simulate the flow of a user-selected notifications.
 
 #### Notification Triggers
