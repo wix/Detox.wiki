@@ -14,7 +14,7 @@ See the [user notifications JSON format documentation page](https://github.com/w
 Using `relauchApp()` with custom params will trigger the mocking mechanism.
 
 ```js
-await device.relaunchApp({userNotification: notification}, done);
+await device.relaunchApp({userNotification: notification});
 ```
 **Example:**
 
