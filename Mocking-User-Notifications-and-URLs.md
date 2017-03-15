@@ -14,18 +14,18 @@ See the [user notifications JSON format documentation page](https://github.com/w
 Using `relauchApp()` with custom params will trigger the mocking mechanism.
 
 ```js
-simulator.relaunchApp({userNotification: notification}, done);
+await device.relaunchApp({userNotification: notification}, done);
 ```
 **Example:**
 
 ```js
 describe('Background push notification', () => {
-	beforeEach((done) => {
-	  simulator.relaunchApp({userNotification: userNotificationPushTrigger}, done)
+	beforeEach(async () => {
+	  await device.relaunchApp({userNotification: userNotificationPushTrigger}, done)
 	});
 
-	it('push notification from background', () => {
-	  expect(element(by.label('From push'))).toBeVisible();
+	it('push notification from background', async () => {
+	  await expect(element(by.label('From push'))).toBeVisible();
 	});
 });
 ```
@@ -35,7 +35,7 @@ describe('Background push notification', () => {
 Use the `sendUserNotification()` method to send notification to running app.
 
 ```js
-simulator.sendUserNotification(notification)
+device.sendUserNotification(notification)
 ```
 
 **Example:**
@@ -44,15 +44,13 @@ simulator.sendUserNotification(notification)
  
 describe('Foreground user notifications', () => {
 
-beforeEach((done) => {
-  simulator.relaunchApp(done);
+beforeEach(async () => {
+  device.relaunchApp();
 });
 
-it('Local notification from inside the app', (done) => {
-  simulator.sendUserNotification(localNotification, () => {
-    expect(element(by.label('from local notificaton'))).toBeVisible();
-    done();
-  });
+it('Local notification from inside the app', (async) => {
+  await device.sendUserNotification(localNotification);
+  await expect(element(by.label('from local notificaton'))).toBeVisible();
  });
 });
 ```
@@ -62,23 +60,24 @@ it('Local notification from inside the app', (done) => {
 #### Mocking App Launch from a URL
 
 ```js
-simulator.relaunchApp({url: url}, done);
+await device.relaunchApp({url: url});
 ```
 
 **Example:**
 
 ```js
 describe('relaunchApp', () => {
-    before((done) => {
-      simulator.relaunchApp({url: 'scheme://some.url'}, done);
+    before(async () => {
+      await device.relaunchApp({url: 'scheme://some.url'});
     });
-    it('should tap successfully', () => {
-		expect(element(by.label('a label'))).toBeVisible();
+
+    it('should tap successfully', async () => {
+      await expect(element(by.label('a label'))).toBeVisible();
     });
   });
 ```
 
 #### Mocking Opening URL on a Launched App
 ```js
-simulator.openURL('scheme://some.url');
+await device.openURL('scheme://some.url');
 ```
