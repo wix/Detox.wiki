@@ -48,7 +48,7 @@ beforeEach(async () => {
   device.relaunchApp();
 });
 
-it('Local notification from inside the app', (async) => {
+it('Local notification from inside the app', async () => {
   await device.sendUserNotification(localNotification);
   await expect(element(by.label('from local notificaton'))).toBeVisible();
  });
